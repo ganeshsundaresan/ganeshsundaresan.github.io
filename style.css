@@ -348,3 +348,7 @@ header {
     .education-container { flex-direction: column; }
     .contact-info { flex-direction: column; gap: 1rem; }
 }
+/* Multiple links on a project card */
+.project-card a + a {
+    margin-left: 1.25rem;
+}
